@@ -1,10 +1,10 @@
 # Color Matching Game
 
-**[Play Color Matching online](https://colormatching.pro/)** · [Five-drop challenge](https://jiangliuliuliu6-ops.github.io/color-matching-game/) · [中文在线试玩](https://colormatching.pro/zh)
+**[Play Color Matching online](https://colormatching.pro/)** · [中文在线试玩](https://colormatching.pro/zh)
 
 Can you mix the blue in Vincent van Gogh’s *The Starry Night*? Start with cobalt, mint and ink. You have five drops. Each drop changes the average color, so the order is up to you.
 
-[![Play the five-drop challenge with Van Gogh’s The Starry Night](starry-night.webp)](https://jiangliuliuliu6-ops.github.io/color-matching-game/)
+[![Play Color Matching with Van Gogh’s The Starry Night](starry-night.webp)](https://colormatching.pro/)
 
 ## Take the next challenge
 
