@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+ <defs>
+  <linearGradient id="sea" x2=".4" y2="1"><stop stop-color="#184d53"/><stop offset="1" stop-color="#45b8a3"/></linearGradient>
+  <linearGradient id="sun" x2=".8" y2=".7"><stop stop-color="#ffce68"/><stop offset="1" stop-color="#ee7154"/></linearGradient>
+ </defs>
+ <g transform="rotate(13 28 28)">
+  <path fill="url(#sea)" d="M27 27C16 20 15 5 25 3c5-1 10 3 9 9 0 4-4 11-7 15Z"/>
+  <path fill="#69bfa9" d="M29 27C30 14 43 5 49 13c6 9-9 14-20 14Z"/>
+  <path fill="url(#sun)" d="M30 29c15-7 27-2 23 7-4 9-19 0-23-7Z"/>
+  <path fill="#d95643" d="M29 30c13 5 19 19 9 21-9 2-10-12-9-21Z"/>
+  <path fill="#eaa443" d="M27 30C29 45 19 58 13 50c-6-8 9-19 14-20Z"/>
+  <path fill="url(#sea)" d="M25 29C19 41 3 44 2 34c0-8 13-9 23-5Z"/>
+  <path fill="#277a80" d="M25 27C12 28 2 18 8 12c7-7 14 6 17 15Z"/>
+  <circle cx="28" cy="28" r="4" fill="#fffaf0"/>
+  <circle cx="28" cy="28" r="2" fill="#23484a"/>
+ </g>
+</svg>
